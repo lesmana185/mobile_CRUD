@@ -12,7 +12,20 @@
           "package_name": "com.example.latihanmobile"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "708663183532-n200upo70jeplktummpvrnjj33hqacr7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.latihanmobile",
+            "certificate_hash": "85c5c047702eefb50172283ba49b5aa5c891cc16"
+          }
+        },
+        {
+          "client_id": "708663183532-65hjr9nustskla40eiomaakmrpoobvsg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyAD89SFlQQiiFFNotg5M7YNESj7dhODdfM"
@@ -20,7 +33,12 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "708663183532-65hjr9nustskla40eiomaakmrpoobvsg.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }
